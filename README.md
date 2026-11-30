@@ -16,6 +16,7 @@ The app checks each file against its sha256 before it keeps it.
 | `quran/recitations/jibreel_tvquran/` | Muhammad Jibreel's second recording, one file an aya (`SSSAAA.mp3`, 6236) | The owner's own collection of the whole-sura files of TvQuran.com («Mohamed Jebril - www.TvQuran.com»); each sura cut at its ayat by what is said (the Quran listening model above, every file heard again and matched to its aya), each stretch copied as it is — no new encoding, nothing added or removed | TvQuran.com's recording; published by the owner's decision (2 Nov 2026), no written permission held |
 | `video/intro/` | Short opening clips (Dhuhr, Isha, Jumuah) | Made by the app's owner | The owner's |
 | `images/prayer_bg/` | Background pictures | The app's own | The owner's |
+| `owner/` | Recordings the owner has not opened to people yet, played only from his own page in the app: `buruj-tafsir-abdelrahman-abdulbasit.m4a` — Tafsir Ibn Kathir (al-Mukhtasar) of Surat al-Buruj read by Abdelrahman, each aya quoted recited by Abdulbasit Abdussamad (murattal, the aya files of verses.quran.com cut at quran.com's word times) | Abdelrahman's reading for the owner; Abdulbasit's recitation as served by quran.com | The owner's decision (30 Nov 2026) |
 | `hayy_media.json` | The list the app reads: each file's path, size, sha256, source and rights | — | — |
 
 The files are kept exactly as received (al-Sha'rawi's only freed from its web markup, as above): no change to the Qur'an text, the page drawing, the fonts, the tafsir or the hadith.
