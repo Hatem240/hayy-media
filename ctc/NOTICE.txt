@@ -1,0 +1,23 @@
+The Quran ear of «حيّ» (Hayy): model_int8.onnx, fb.bin, vocab.json
+====================================================================
+
+Source model : mrmuminov/quran-fastconformer-ctc-ar (https://huggingface.co/mrmuminov/quran-fastconformer-ctc-ar)
+               files onnx/model_int8.onnx, onnx/fb.bin, vocab.json, as published (unchanged)
+Base model   : nvidia/stt_ar_fastconformer_hybrid_large_pcd_v1.0
+               (https://huggingface.co/nvidia/stt_ar_fastconformer_hybrid_large_pcd_v1.0), by NVIDIA
+License      : Creative Commons Attribution 4.0 International (CC-BY-4.0)
+               https://creativecommons.org/licenses/by/4.0/
+
+Changes made : none to the weights. GitHub keeps no file over 100 MB, so model_int8.onnx lies here cut in two
+               halves at byte 86,923,697; the app joins them in order and keeps the result only if its size and
+               sha256 are the ones below.
+
+Files (sha256)
+  model_int8.onnx      173,847,393  acfecea696b8ab2e99cf40cd7463bc3a4e323a4771dd7e54db372d076d51a97c  (joined)
+  model_int8.onnx.1     86,923,697  52901fdc08ae2a30fc40f9da854b689d7a338094fb15acf39b5a81eca79478ad
+  model_int8.onnx.2     86,923,696  98ff1096f470ddc4b13b3cc26831266081644e7ca1e49fe32f4f321e267ebfc4
+  fb.bin                    82,240  c945728a2dd8fd71de1febfa8698060aee309ba36890f1850f9662e1755861ef
+  vocab.json                   371  49db68a5952c24c1f9a1e5f07792b8ed25541a0dade16f46add7e0e22767748b
+
+Downloaded on the phone once, at the owner's choice («سمّع بصوتك», «اتبعني», «ابحث بصوتك», or its row in
+«التنزيلات والتخزين»), then heard on the phone alone; no audio leaves it. Put here on the owner's word, 2026-12-01.
