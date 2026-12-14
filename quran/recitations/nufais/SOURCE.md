@@ -1,7 +1,7 @@
 # Sheikh Ahmad al-Nufais (أحمد النفيس) — one file an aya
 
-`SSSAAA.mp3`, 6236 files: sura `SSS`, aya `AAA`. Hafs 'an 'Asim, murattal. mp3, 32 kb/s, mono, 22.05 kHz (as `jibreel_tvquran/`);
-al-Baqara (`002*.mp3`) 64 kb/s (its source is 44.1 kHz, 162 kb/s).
+`SSSAAA.mp3`, 6236 files: sura `SSS`, aya `AAA`. Hafs 'an 'Asim, murattal. mp3, 64 kb/s, mono, 22.05 kHz;
+al-Fatiha (`001*.mp3`, cut by hand) 32 kb/s.
 
 ## Source
 
@@ -22,16 +22,20 @@ mp3quran.net named as the source. Contact: mp3quran.net's own contact page.
 
 ## How the files were cut
 
-- Each sura decoded once; each aya cut at mp3quran.net's timing for it, the cut moved to the middle of the nearest pause
-  (within ±240 ms; where the reciter joins two ayat, the quietest point just after the mark), 8 ms fades, encoded
-  through a `.part` file. The last aya of each sura runs to the end of the voice.
+- Each sura decoded once; each aya cut at mp3quran.net's timing for it, the cut moved to the middle of the longest
+  pause or breath (≥160 ms) within ±400 ms of the mark; where the reciter joins two ayat without a breath, the quietest
+  point just after the mark, with a 60 ms soft end. 15 ms fade in. Encoded through a `.part` file. The last aya of
+  each sura runs to the end of the voice. (First cut 4–8 Dec at 32 kb/s and ±240 ms; cut again 14 Dec at 64 kb/s
+  after the owner heard al-Baqara choppy, with a metallic sound.) Three boundaries keep ±240 ms, where the wider window
+  found a pause inside a word: 82:1, 84:2, 96:4.
 - Aya 1 of each sura starts after the basmala (as the other recitations here); 1:1 (al-Fatiha) *is* the basmala.
   His recording of al-Fatiha has no basmala, so `001001.mp3` is the basmala from the opening of at-Tariq (86),
   and al-Fatiha's 7 ayat were cut by hand from its pauses (each heard back by the listening model).
-- Al-Baqara (2), cut again 14 Dec 2026 after the owner heard it choppy: mp3quran.net has since given timings for the
-  file as it is now (its first cut, 8 Dec, was found by the listening model, and a third of those cuts fell inside the
-  voice). Cut at those timings, each cut into a pause or breath (≥160 ms, within ±400 ms of the mark); 17 of 285 are
-  ayat he joins without a breath, cut at the quietest point with a 60 ms soft end; 64 kb/s. Every aya's start heard back.
+- Al-Baqara (2): mp3quran.net has since given timings for the file as it is now (its first cut, 8 Dec, was found by
+  the listening model, and a third of those cuts fell inside the voice); 17 of its 285 boundaries are ayat he joins
+  without a breath.
+- 14 Dec, the 64 kb/s cut: every aya's start heard back again (all 6229 outside al-Fatiha), and every boundary that
+  moved from the 32 kb/s cut by more than 200 ms (168) heard on its own.
 - Checked by ear with the listening model: a random 80; every aya whose length is far from Muhammad Jibreel's
   for the same aya (where a repeat or a wrong mark shows), with its neighbours; the start of every aya (its first
   words heard back, all 6236); and the end of the aya before each moved boundary.
