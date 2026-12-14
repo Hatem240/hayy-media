@@ -1,6 +1,7 @@
 # Sheikh Ahmad al-Nufais (أحمد النفيس) — one file an aya
 
-`SSSAAA.mp3`, 6236 files: sura `SSS`, aya `AAA`. Hafs 'an 'Asim, murattal. mp3, 32 kb/s, mono, 22.05 kHz (as `jibreel_tvquran/`).
+`SSSAAA.mp3`, 6236 files: sura `SSS`, aya `AAA`. Hafs 'an 'Asim, murattal. mp3, 32 kb/s, mono, 22.05 kHz (as `jibreel_tvquran/`);
+al-Baqara (`002*.mp3`) 64 kb/s (its source is 44.1 kHz, 162 kb/s).
 
 ## Source
 
@@ -27,8 +28,10 @@ mp3quran.net named as the source. Contact: mp3quran.net's own contact page.
 - Aya 1 of each sura starts after the basmala (as the other recitations here); 1:1 (al-Fatiha) *is* the basmala.
   His recording of al-Fatiha has no basmala, so `001001.mp3` is the basmala from the opening of at-Tariq (86),
   and al-Fatiha's 7 ayat were cut by hand from its pauses (each heard back by the listening model).
-- Al-Baqara (2): the file is a different edit from the one mp3quran.net's timings describe (≈12 min longer), so its ayat
-  were found by what is said (the Quran listening model in `asr/`, as for `jibreel_tvquran/`).
+- Al-Baqara (2), cut again 14 Dec 2026 after the owner heard it choppy: mp3quran.net has since given timings for the
+  file as it is now (its first cut, 8 Dec, was found by the listening model, and a third of those cuts fell inside the
+  voice). Cut at those timings, each cut into a pause or breath (≥160 ms, within ±400 ms of the mark); 17 of 285 are
+  ayat he joins without a breath, cut at the quietest point with a 60 ms soft end; 64 kb/s. Every aya's start heard back.
 - Checked by ear with the listening model: a random 80; every aya whose length is far from Muhammad Jibreel's
   for the same aya (where a repeat or a wrong mark shows), with its neighbours; the start of every aya (its first
   words heard back, all 6236); and the end of the aya before each moved boundary.
@@ -36,6 +39,4 @@ mp3quran.net named as the source. Contact: mp3quran.net's own contact page.
   off; each of these starts was moved to his first reading of the aya (36): 6:32, 6:101, 6:103, 6:132, 7:177,
   11:69, 14:7, 16:79, 17:14, 19:92, 20:24, 20:98, 21:94, 21:96, 21:106, 23:57, 25:18, 34:23, 34:43, 37:23, 38:45,
   38:55, 42:3, 43:46, 46:2, 55:31, 55:77, 68:40, 69:16, 69:18, 69:31, 70:39, 73:10, 79:18, 79:37, 88:13.
-  Al-Baqara 1 starts at «الم», after the isti'adha and the basmala; its later part was aligned again in ~20 s pieces
-  (from aya 246, where the long pieces had lost the model's word times), and 2:2, 2:132, 2:144, 2:211, 2:250, 2:278
-  were moved to the pause heard on both sides.
+  Al-Baqara 1 starts at «الم», after the isti'adha and the basmala.
